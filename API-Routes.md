@@ -17,5 +17,7 @@
 # Channel
 
 - GET api/channels
+- POST api/channels/:channelId
+- PUT api/channels/:channelId
 - DELETE api/channels/:channelId
 
