@@ -3,7 +3,7 @@
 - GET api/users/:userId
 - POST api/users
 - PUT api/users/:userId
-- DELETE api/users/:userID
+- DELETE api/users/:userId
 
 # Server
 
