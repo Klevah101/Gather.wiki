@@ -21,11 +21,11 @@
 - PUT api/channels/:channelId
 - DELETE api/channels/:channelId
 
-# Post
-- GET api/post
-- POST api/post
-- PUT api/post/:postId
-- DELETE api/post/:postId
+# Channel Post
+- GET api/channelPost
+- POST api/channelPost
+- PUT api/channelPost/:channelPostId
+- DELETE api/channelPost/:channelPostId
 
 # Reaction
 - DELETE api/reactions/:reactionId
