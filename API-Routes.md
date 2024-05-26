@@ -28,6 +28,7 @@
 - DELETE api/channelPost/:channelPostId
 
 # Reaction
+- POST api/reactions
 - DELETE api/reactions/:reactionId
 
 
