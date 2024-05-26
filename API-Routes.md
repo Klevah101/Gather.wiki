@@ -21,3 +21,9 @@
 - PUT api/channels/:channelId
 - DELETE api/channels/:channelId
 
+# Post
+- GET api/post
+- POST api/post
+- PUT api/post/:postId
+- DELETE api/post/:postId
+
