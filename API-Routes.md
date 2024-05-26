@@ -27,3 +27,7 @@
 - PUT api/post/:postId
 - DELETE api/post/:postId
 
+# Reaction
+- DELETE api/reactions/:reactionId
+
+
