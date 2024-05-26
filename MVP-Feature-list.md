@@ -6,5 +6,6 @@
 - Create a new server
 - delete a server they are an admin of
 - can view post on a server they are a member of
-- post a message on a server they are a member of
+- create/post a message on a server they are a member of
+- delete/edit a message they have created
 - add a reaction to post found on servers they are members of
