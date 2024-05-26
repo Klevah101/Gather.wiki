@@ -1,3 +1,3 @@
 # User
 
---GET API/userId
+-GET API/userId
