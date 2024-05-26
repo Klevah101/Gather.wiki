@@ -10,7 +10,7 @@
 - delete/edit a message they have created
 - add/delete a reaction to post found on servers they are members of
 
-#Bonus: Direct message other users
+# Bonus: Direct message other users
 - send other users direct messages
 - edit direct messages
 - delete direct messages
