@@ -1,3 +1,21 @@
 # User
 
-- GET api/user/:userId
+- GET api/users/:userId
+- POST api/users
+- PUT api/users/:userId
+- DELETE api/users/:userID
+
+# Server
+
+- GET api/servers/:serverId
+- GET api/servers/:serverId/channels
+- POST api/servers
+- POST api/servers/:serverId/channels
+- PUT api/servers/:serverId
+- DELETE api/servers/:serverId
+
+# Channel
+
+- GET api/channels
+- DELETE api/channels/:channelId
+
